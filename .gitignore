@@ -1,0 +1,6 @@
+工作文件/
+参考资料/
+.qwenpaw/
+__pycache__/
+*.pyc
+.DS_Store

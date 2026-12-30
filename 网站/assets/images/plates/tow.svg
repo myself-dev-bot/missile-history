@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a3a34"/><stop offset="1" stop-color="#19100d"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".07"/></pattern></defs>
+<rect width="1200" height="800" fill="url(#bg)"/><rect width="1200" height="800" fill="url(#grid)"/><rect x="28" y="28" width="1144" height="744" fill="none" stroke="#fff" stroke-opacity=".18"/>
+<g stroke="#dfb99f" stroke-width="6" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M 220 390 Q 330 350 480 350 L 760 350 L 900 390 L 760 430 L 480 430 Q 330 430 220 390 Z" fill="#dfb99f" fill-opacity=".14"/><path d="M 400 350 L 460 260 L 570 260 L 620 350 Z" fill="#dfb99f" fill-opacity=".12"/><path d="M 400 430 L 460 520 L 570 520 L 620 430 Z" fill="#dfb99f" fill-opacity=".12"/><path d="M 760 350 L 860 300 L 820 390 Z M 760 430 L 860 480 L 820 390 Z" fill="#dfb99f" fill-opacity=".18"/><circle cx="270" cy="390" r="16" fill="#dfb99f" fill-opacity=".35"/><text x="600" y="610" text-anchor="middle" font-size="22" fill="#dfb99f" opacity=".78" font-family="monospace">弹翼/战斗部/末制导/发动机</text></g>
+<text x="60" y="690" font-family="'Noto Serif CJK SC','Songti SC',serif" font-size="44" font-weight="700" fill="#fff">BGM-71 TOW 反坦克导弹</text>
+<text x="60" y="730" font-family="monospace" font-size="16" fill="#fff" opacity=".82">美国 · 1970 · 战术导弹（反舰/反坦克） · high</text>
+<text x="60" y="756" font-family="monospace" font-size="14" fill="#fff" opacity=".62">约 3–4 km · 制导：光学跟踪+线导（SACLOS） · 弹头：破甲战斗部</text>
+<text x="1140" y="70" text-anchor="end" font-family="monospace" font-size="14" fill="#fff" opacity=".65">结构示意 · 非历史照片</text></svg>

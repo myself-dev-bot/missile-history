@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a463c"/><stop offset="1" stop-color="#0f1710"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".07"/></pattern></defs>
+<rect width="1200" height="800" fill="url(#bg)"/><rect width="1200" height="800" fill="url(#grid)"/><rect x="28" y="28" width="1144" height="744" fill="none" stroke="#fff" stroke-opacity=".18"/>
+<g stroke="#d8ca9b" stroke-width="6" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M 210 390 Q 300 350 480 350 L 760 350 L 900 390 L 760 430 L 480 430 Q 300 430 210 390 Z" fill="#d8ca9b" fill-opacity=".14"/><path d="M 400 350 L 500 220 L 620 220 L 700 350 Z" fill="#d8ca9b" fill-opacity=".12"/><path d="M 640 430 L 700 540 L 800 540 L 760 430 Z" fill="#d8ca9b" fill-opacity=".12"/><circle cx="840" cy="390" r="20" fill="#d8ca9b" fill-opacity=".35"/><path d="M 260 390 L 180 420 M 260 390 L 180 360" stroke-width="4" opacity=".55"/><text x="600" y="250" text-anchor="middle" font-size="22" fill="#d8ca9b" opacity=".78" font-family="monospace">弹翼/升力面</text><text x="600" y="580" text-anchor="middle" font-size="22" fill="#d8ca9b" opacity=".78" font-family="monospace">涡扇/脉冲喷气 + 制导舱</text></g>
+<text x="60" y="690" font-family="'Noto Serif CJK SC','Songti SC',serif" font-size="44" font-weight="700" fill="#fff">V-1 巡航导弹</text>
+<text x="60" y="730" font-family="monospace" font-size="16" fill="#fff" opacity=".82">德国 · 1944 · 巡航导弹 · high</text>
+<text x="60" y="756" font-family="monospace" font-size="14" fill="#fff" opacity=".62">约 250 km · 制导：陀螺仪+气压高度+航程计算（预设） · 弹头：约 850 kg 高爆</text>
+<text x="1140" y="70" text-anchor="end" font-family="monospace" font-size="14" fill="#fff" opacity=".65">结构示意 · 非历史照片</text></svg>
